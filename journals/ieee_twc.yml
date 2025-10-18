@@ -1,0 +1,51 @@
+id: ieee_twc
+title: IEEE Transactions on Wireless Communications
+publisher: IEEE
+version: '2025-10-18'
+class: IEEEtran
+class_options:
+- journal
+bibliography:
+  engine: bibtex
+  bst: IEEEtran
+citation_style: numeric
+math_engine: pdflatex
+packages_allowed:
+- amsmath
+- amssymb
+- graphicx
+- booktabs
+- cite
+- xcolor
+- algorithm
+- algpseudocode
+- subfig
+- hyperref
+section_policy:
+  order:
+  - Abstract
+  - Index Terms
+  - Introduction
+  - Related Work
+  - System Model
+  - Methods
+  - Results
+  - Discussion
+  - Conclusion
+  - Acknowledgments
+  - References
+float_policy:
+  figure_exts:
+  - pdf
+  - png
+  - jpg
+  - tif
+  min_dpi: 300
+  max_width_frac: 0.95
+reference_policy:
+  require_doi: true
+  max_authors_before_etal: 6
+submission_artifacts:
+  build_pdf: false
+  include_source_zip: true
+template: ieee_template.tex

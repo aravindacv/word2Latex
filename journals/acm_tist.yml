@@ -1,0 +1,45 @@
+id: acm_tist
+title: ACM Transactions on Intelligent Systems and Technology
+publisher: ACM
+version: '2025-10-18'
+class: acmart
+class_options:
+- manuscript
+bibliography:
+  engine: bibtex
+  bst: ACM-Reference-Format
+citation_style: author-year
+math_engine: pdflatex
+packages_allowed:
+- amsmath
+- amssymb
+- graphicx
+- booktabs
+- hyperref
+section_policy:
+  order:
+  - Abstract
+  - Introduction
+  - Related Work
+  - Methods
+  - Experiments
+  - Results
+  - Discussion
+  - Conclusion
+  - Acknowledgments
+  - References
+float_policy:
+  figure_exts:
+  - pdf
+  - png
+  - jpg
+  - tif
+  min_dpi: 300
+  max_width_frac: 0.95
+reference_policy:
+  require_doi: true
+  max_authors_before_etal: 6
+submission_artifacts:
+  build_pdf: false
+  include_source_zip: true
+template: acm_template.tex

@@ -1,0 +1,26 @@
+id: springer_sn_2025
+publisher: Springer Nature
+title: Scientific Reports
+class: sn-jnl
+class_options: [sn-basic]
+bibliography:
+  engine: bibtex
+  bst: sn-basic
+citation_style: numeric
+math_engine: pdflatex
+packages_allowed: [amsmath, amssymb, graphicx, booktabs, hyperref]
+section_policy:
+  order: [Abstract, Introduction, Results, Discussion, Methods, Data availability, Code availability, Acknowledgements, Author contributions, Competing interests, Additional information, References]
+float_policy:
+  figure_exts: [pdf, png, jpg, tif]
+  min_dpi: 300
+  max_width_frac: 0.95
+reference_policy:
+  require_doi: true
+  max_authors_before_etal: 10
+length_limits:
+  words: 9000
+submission_artifacts:
+  build_pdf: false
+  include_source_zip: true
+version: "2025-10-01"

@@ -1,0 +1,63 @@
+{
+  "journal_id": "springer_sn_2025",
+  "conv_warnings": [],
+  "lint_warnings": [
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Methods",
+      "suggestion": "Add a section titled 'Methods' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Data availability",
+      "suggestion": "Add a section titled 'Data availability' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Code availability",
+      "suggestion": "Add a section titled 'Code availability' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Acknowledgements",
+      "suggestion": "Add a section titled 'Acknowledgements' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Author contributions",
+      "suggestion": "Add a section titled 'Author contributions' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Competing interests",
+      "suggestion": "Add a section titled 'Competing interests' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Additional information",
+      "suggestion": "Add a section titled 'Additional information' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: References",
+      "suggestion": "Add a section titled 'References' as required by the journal."
+    }
+  ],
+  "fixes_applied": []
+}

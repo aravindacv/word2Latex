@@ -1,0 +1,26 @@
+id: ieee_access_2025
+publisher: IEEE
+title: IEEE Access
+class: IEEEtran
+class_options: [journal]
+bibliography:
+  engine: bibtex
+  bst: IEEEtran
+citation_style: numeric
+math_engine: pdflatex
+packages_allowed: [amsmath, amssymb, graphicx, subfig, cite, booktabs, xcolor, algorithm, algpseudocode]
+section_policy:
+  order: [Abstract, Index Terms, Introduction, Methods, Results, Discussion, Conclusion, Acknowledgments, References]
+float_policy:
+  figure_exts: [pdf, png, jpg]
+  min_dpi: 300
+  max_width_frac: 0.9
+reference_policy:
+  require_doi: true
+  max_authors_before_etal: 6
+length_limits:
+  pages: 12
+submission_artifacts:
+  build_pdf: false
+  include_source_zip: true
+version: "2025-10-01"

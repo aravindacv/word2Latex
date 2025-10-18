@@ -1,0 +1,43 @@
+id: mdpi_machines
+title: Machines
+publisher: MDPI
+version: '2025-10-18'
+class: mdpi
+class_options:
+- article
+bibliography:
+  engine: bibtex
+  bst: mdpi
+citation_style: numeric
+math_engine: pdflatex
+packages_allowed:
+- amsmath
+- amssymb
+- graphicx
+- booktabs
+- hyperref
+section_policy:
+  order:
+  - Abstract
+  - Introduction
+  - Materials and Methods
+  - Results
+  - Discussion
+  - Conclusions
+  - Acknowledgments
+  - References
+float_policy:
+  figure_exts:
+  - pdf
+  - png
+  - jpg
+  - tif
+  min_dpi: 300
+  max_width_frac: 0.95
+reference_policy:
+  require_doi: true
+  max_authors_before_etal: 6
+submission_artifacts:
+  build_pdf: false
+  include_source_zip: true
+template: mdpi_template.tex

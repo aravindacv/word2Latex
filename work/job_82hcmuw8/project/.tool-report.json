@@ -1,0 +1,70 @@
+{
+  "journal_id": "ieee_access_2025",
+  "conv_warnings": [],
+  "lint_warnings": [
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Abstract",
+      "suggestion": "Add a section titled 'Abstract' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Index Terms",
+      "suggestion": "Add a section titled 'Index Terms' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Introduction",
+      "suggestion": "Add a section titled 'Introduction' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Methods",
+      "suggestion": "Add a section titled 'Methods' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Results",
+      "suggestion": "Add a section titled 'Results' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Discussion",
+      "suggestion": "Add a section titled 'Discussion' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Conclusion",
+      "suggestion": "Add a section titled 'Conclusion' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: Acknowledgments",
+      "suggestion": "Add a section titled 'Acknowledgments' as required by the journal."
+    },
+    {
+      "id": "missing_section",
+      "severity": "warning",
+      "location": "main.tex",
+      "message": "Required section not detected: References",
+      "suggestion": "Add a section titled 'References' as required by the journal."
+    }
+  ],
+  "fixes_applied": []
+}
